@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Patidar Digital Hub — #1 Digital Services Company in Indore</title>
+  <meta name="description" content="Patidar Digital Hub — MSME Certified digital agency in Indore offering AI Solutions, Web Development, Data Entry, Digital Marketing & Graphic Design. Trusted by 200+ clients."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">PDH</div>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <span class="loader-text">Initializing Digital Hub...</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <div class="logo-mark">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="url(#logoGrad)"/>
+            <path d="M8 8h6v16H8V8zm10 0h6v7h-6V8zm0 9h6v7h-6v-7z" fill="white" opacity="0.9"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#00C9FF"/>
+                <stop offset="1" stop-color="#0066CC"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">Patidar Digital Hub</span>
+          <span class="logo-sub">Indore's #1 Agency</span>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tel:+919XXXXXXXXX" class="nav-phone">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 012.18 1.18 2 2 0 014 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 8a16 16 0 006.91 6.91"/></svg>
+          +91 98765-XXXXX
+        </a>
+        <a href="#contact" class="btn-nav-cta">Get Free Quote</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="home">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badges">
+        <div class="badge-pill badge-msme">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          MSME Certified
+        </div>
+        <div class="badge-pill badge-rating">
+          <span class="star-fill">★★★★★</span> 5.0 Rated
+        </div>
+        <div class="badge-pill badge-clients">
+          <span class="pulse-green"></span> 200+ Active Clients
+        </div>
+      </div>
+
+      <h1 class="hero-headline">
+        Indore's <span class="text-cyan">#1</span> Digital<br/>
+        Agency — Where<br/>
+        <span class="typewriter-wrap">
+          <span class="typewriter-text" id="typewriter">AI Meets Results</span>
+          <span class="typewriter-cursor">|</span>
+        </span>
+      </h1>
+
+      <p class="hero-desc">
+        We transform Indian businesses with AI-powered outreach, custom web development,
+        precision data entry, and data-driven digital marketing. Scale faster. Convert more.
+      </p>
+
+      <div class="hero-cta-row">
+        <a href="#contact" class="btn-primary">
+          Start Your Project
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#services" class="btn-secondary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          View Services
+        </a>
+      </div>
+
+      <div class="hero-stats-row">
+        <div class="hstat">
+          <span class="hstat-num" data-count="200">0</span><span class="hstat-plus">+</span>
+          <span class="hstat-label">Clients Served</span>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hstat">
+          <span class="hstat-num" data-count="5">0</span><span class="hstat-plus">+</span>
+          <span class="hstat-label">Years Experience</span>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hstat">
+          <span class="hstat-num" data-count="50">0</span><span class="hstat-plus">+</span>
+          <span class="hstat-label">Services Offered</span>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hstat">
+          <span class="hstat-num" data-count="98">0</span><span class="hstat-plus">%</span>
+          <span class="hstat-label">Satisfaction Rate</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="dashboard-mock">
+        <div class="dash-header">
+          <div class="dash-dots"><span></span><span></span><span></span></div>
+          <span class="dash-title">PDH Analytics Dashboard</span>
+        </div>
+        <div class="dash-body">
+          <div class="dash-metric">
+            <span class="dm-label">Lead Growth</span>
+            <span class="dm-val cyan">+340%</span>
+            <div class="dm-bar"><div class="dm-fill" style="--w:82%"></div></div>
+          </div>
+          <div class="dash-metric">
+            <span class="dm-label">Traffic Increase</span>
+            <span class="dm-val gold">+218%</span>
+            <div class="dm-bar"><div class="dm-fill gold-fill" style="--w:65%"></div></div>
+          </div>
+          <div class="dash-metric">
+            <span class="dm-label">Conversion Rate</span>
+            <span class="dm-val cyan">+5x</span>
+            <div class="dm-bar"><div class="dm-fill" style="--w:76%"></div></div>
+          </div>
+          <div class="dash-chart">
+            <svg class="mini-chart" viewBox="0 0 200 60" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="cg1" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#00C9FF" stop-opacity="0.4"/>
+                  <stop offset="100%" stop-color="#00C9FF" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M0,55 L20,45 L40,50 L60,30 L80,35 L100,20 L120,25 L140,10 L160,15 L180,5 L200,8" stroke="#00C9FF" stroke-width="2" fill="none" class="chart-line"/>
+              <path d="M0,55 L20,45 L40,50 L60,30 L80,35 L100,20 L120,25 L140,10 L160,15 L180,5 L200,8 L200,60 L0,60Z" fill="url(#cg1)" class="chart-area"/>
+            </svg>
+          </div>
+          <div class="dash-clients-row">
+            <span class="dc-label">Recent Projects</span>
+            <div class="dc-avatars">
+              <div class="dc-av" style="--hue:200">ES</div>
+              <div class="dc-av" style="--hue:280">MT</div>
+              <div class="dc-av" style="--hue:30">RK</div>
+              <div class="dc-av" style="--hue:160">SJ</div>
+              <span class="dc-more">+18</span>
+            </div>
+          </div>
+        </div>
+        <div class="dash-notif">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#00C9FF" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          New lead converted — ₹45,000 deal closed
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ==================== TICKER ==================== -->
+  <div class="ticker-strip">
+    <div class="ticker-track">
+      <div class="ticker-item"><span class="tick-dot"></span> Data Entry &amp; Processing</div>
+      <div class="ticker-item"><span class="tick-dot gold-dot"></span> Web Development</div>
+      <div class="ticker-item"><span class="tick-dot"></span> AI-Powered Solutions</div>
+      <div class="ticker-item"><span class="tick-dot gold-dot"></span> Digital Marketing</div>
+      <div class="ticker-item"><span class="tick-dot"></span> Graphic Design</div>
+      <div class="ticker-item"><span class="tick-dot gold-dot"></span> Lead Generation</div>
+      <div class="ticker-item"><span class="tick-dot"></span> SEO &amp; Content</div>
+      <div class="ticker-item"><span class="tick-dot gold-dot"></span> Social Media Management</div>
+      <!-- duplicate for infinite scroll -->
+      <div class="ticker-item"><span class="tick-dot"></span> Data Entry &amp; Processing</div>
+      <div class="ticker-item"><span class="tick-dot gold-dot"></span> Web Development</div>
+      <div class="ticker-item"><span class="tick-dot"></span> AI-Powered Solutions</div>
+      <div class="ticker-item"><span class="tick-dot gold-dot"></span> Digital Marketing</div>
+      <div class="ticker-item"><span class="tick-dot"></span> Graphic Design</div>
+      <div class="ticker-item"><span class="tick-dot gold-dot"></span> Lead Generation</div>
+      <div class="ticker-item"><span class="tick-dot"></span> SEO &amp; Content</div>
+      <div class="ticker-item"><span class="tick-dot gold-dot"></span> Social Media Management</div>
+    </div>
+  </div>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-wrapper">
+        <div class="about-left reveal">
+          <div class="about-img-wrap">
+            <div class="about-img-card">
+              <div class="about-img-inner">
+                <div class="about-city-tag">📍 Indore, Madhya Pradesh</div>
+                <div class="about-number-display">
+                  <span class="and-big">200<sup>+</sup></span>
+                  <span class="and-sub">Businesses Transformed</span>
+                </div>
+                <div class="about-badges-stack">
+                  <div class="cert-badge">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFB800" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    <div><strong>MSME Certified</strong><span>Govt. of India</span></div>
+                  </div>
+                  <div class="cert-badge">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00C9FF" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+                    <div><strong>Award Winning</strong><span>Best Digital Agency</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="about-float-card fc1">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00C9FF" stroke-width="2.5"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+              <div><strong>5x More Leads</strong><span>AI-Powered Outreach</span></div>
+            </div>
+            <div class="about-float-card fc2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFB800" stroke-width="2.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              <div><strong>Full Stack Agency</strong><span>Design → Deploy</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-right reveal">
+          <span class="section-tag">Who We Are</span>
+          <h2 class="section-title">Indore's Most Trusted<br/><span class="text-cyan">Digital Growth Partner</span></h2>
+          <p class="about-desc">
+            Patidar Digital Hub is a government-certified MSME digital agency headquartered in Indore, Madhya Pradesh. We help Indian businesses — from exporters and manufacturers to IT firms and startups — acquire more customers, streamline operations, and maximize their digital presence.
+          </p>
+          <p class="about-desc">
+            Our edge is the integration of cutting-edge AI tools with proven digital strategies, delivering results that traditional agencies simply can't match. We grow when you grow — that's our promise.
+          </p>
+          <div class="about-pillars">
+            <div class="pillar">
+              <div class="pillar-icon">🤖</div>
+              <div>
+                <strong>AI-Powered</strong>
+                <span>5x more qualified leads using automation</span>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">📊</div>
+              <div>
+                <strong>Data-Driven</strong>
+                <span>Every decision backed by real analytics</span>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">🤝</div>
+              <div>
+                <strong>Partnership Model</strong>
+                <span>Long-term growth, not one-time projects</span>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn-primary">Work With Us
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES ==================== -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Comprehensive Digital<br/><span class="text-cyan">Services for Every Goal</span></h2>
+        <p class="section-sub">From raw data processing to full-scale AI campaigns — we handle every layer of your digital strategy.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <div class="svc-card reveal" data-delay="0">
+          <div class="svc-num">01</div>
+          <div class="svc-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+              <path d="M7 8h4M7 11h6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="svc-title">Data Entry &amp; Processing</h3>
+          <p class="svc-desc">Accurate, fast, and scalable data entry services for businesses of all sizes. Excel, CRM, ERP, and custom database management.</p>
+          <ul class="svc-list">
+            <li>Product catalog management</li>
+            <li>Document digitization</li>
+            <li>Database cleaning &amp; migration</li>
+            <li>Survey &amp; form processing</li>
+          </ul>
+          <a href="#contact" class="svc-link">Get Quote →</a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="svc-card reveal" data-delay="100">
+          <div class="svc-num">02</div>
+          <div class="svc-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+            </svg>
+          </div>
+          <h3 class="svc-title">Web Development</h3>
+          <p class="svc-desc">Custom, responsive websites and web applications built with modern tech stacks. Designed to convert visitors into customers.</p>
+          <ul class="svc-list">
+            <li>Business &amp; corporate websites</li>
+            <li>E-commerce stores</li>
+            <li>Landing pages &amp; funnels</li>
+            <li>Web app development</li>
+          </ul>
+          <a href="#contact" class="svc-link">Get Quote →</a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="svc-card reveal" data-delay="200">
+          <div class="svc-num">03</div>
+          <div class="svc-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72M10.48 21.23C8.65 14.35 5.56 10.5 2.1 8.19M15.78 21.5a25.79 25.79 0 01-9.46-18.74"/>
+            </svg>
+          </div>
+          <h3 class="svc-title">Graphic Design</h3>
+          <p class="svc-desc">Eye-catching brand identities, marketing creatives, and digital assets that make your business instantly recognizable.</p>
+          <ul class="svc-list">
+            <li>Logo &amp; brand identity</li>
+            <li>Social media creatives</li>
+            <li>Brochures &amp; flyers</li>
+            <li>UI/UX design</li>
+          </ul>
+          <a href="#contact" class="svc-link">Get Quote →</a>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="svc-card svc-featured reveal" data-delay="0">
+          <div class="svc-featured-badge">Most Popular</div>
+          <div class="svc-num">04</div>
+          <div class="svc-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+            </svg>
+          </div>
+          <h3 class="svc-title">Digital Marketing</h3>
+          <p class="svc-desc">Full-funnel digital marketing campaigns on Google, Meta, Instagram and more — backed by data and optimized for maximum ROI.</p>
+          <ul class="svc-list">
+            <li>Google Ads &amp; Meta Ads</li>
+            <li>SEO &amp; content strategy</li>
+            <li>Email marketing</li>
+            <li>Analytics &amp; reporting</li>
+          </ul>
+          <a href="#contact" class="svc-link">Get Quote →</a>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="svc-card reveal" data-delay="100">
+          <div class="svc-num">05</div>
+          <div class="svc-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 2a2 2 0 012 2c0 .74-.4 1.387-1 1.732V7h3a3 3 0 013 3v10a2 2 0 01-2 2H7a2 2 0 01-2-2V10a3 3 0 013-3h3V5.732A2 2 0 0110 4a2 2 0 012-2z"/>
+              <path d="M10 14a2 2 0 104 0 2 2 0 00-4 0z"/>
+            </svg>
+          </div>
+          <h3 class="svc-title">AI Solutions</h3>
+          <p class="svc-desc">Harness artificial intelligence to automate outreach, generate qualified leads, and gain competitive business intelligence.</p>
+          <ul class="svc-list">
+            <li>AI-powered lead generation</li>
+            <li>Chatbots &amp; automation</li>
+            <li>Predictive analytics</li>
+            <li>AI content generation</li>
+          </ul>
+          <a href="#contact" class="svc-link">Get Quote →</a>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="svc-card reveal" data-delay="200">
+          <div class="svc-num">06</div>
+          <div class="svc-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+            </svg>
+          </div>
+          <h3 class="svc-title">Lead Generation</h3>
+          <p class="svc-desc">B2B and B2C lead generation campaigns targeting exporters, manufacturers, startups, and MSMEs across India.</p>
+          <ul class="svc-list">
+            <li>LinkedIn &amp; cold outreach</li>
+            <li>Lead nurturing funnels</li>
+            <li>WhatsApp campaigns</li>
+            <li>CRM integration</li>
+          </ul>
+          <a href="#contact" class="svc-link">Get Quote →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== STATS COUNTER ==================== -->
+  <section class="stats-section" id="stats">
+    <div class="stats-bg">
+      <div class="stats-line sl1"></div>
+      <div class="stats-line sl2"></div>
+    </div>
+    <div class="container stats-inner">
+      <div class="stat-block reveal" data-delay="0">
+        <div class="sb-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <span class="sb-num counter" data-target="200">0</span><span class="sb-plus">+</span>
+        <span class="sb-label">Happy Clients</span>
+      </div>
+      <div class="stat-block reveal" data-delay="100">
+        <div class="sb-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        </div>
+        <span class="sb-num counter" data-target="850">0</span><span class="sb-plus">+</span>
+        <span class="sb-label">Projects Completed</span>
+      </div>
+      <div class="stat-block reveal" data-delay="200">
+        <div class="sb-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <span class="sb-num counter" data-target="5">0</span><span class="sb-plus">+</span>
+        <span class="sb-label">Years in Business</span>
+      </div>
+      <div class="stat-block reveal" data-delay="300">
+        <div class="sb-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <span class="sb-num counter" data-target="98">0</span><span class="sb-plus">%</span>
+        <span class="sb-label">Client Satisfaction</span>
+      </div>
+      <div class="stat-block reveal" data-delay="400">
+        <div class="sb-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <span class="sb-num counter" data-target="24">0</span><span class="sb-plus">hr</span>
+        <span class="sb-label">Avg. Response Time</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROCESS ==================== -->
+  <section class="section" id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">How It Works</span>
+        <h2 class="section-title">From Brief to <span class="text-gold">Business Results</span><br/>in 5 Simple Steps</h2>
+        <p class="section-sub">Our streamlined process ensures every project is delivered on time, within budget, and beyond expectations.</p>
+      </div>
+      <div class="process-timeline">
+        <div class="process-line"></div>
+        <div class="process-step reveal" data-delay="0">
+          <div class="ps-dot">
+            <span class="ps-num">1</span>
+          </div>
+          <div class="ps-card">
+            <div class="ps-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <h4>Free Consultation</h4>
+            <p>Tell us your goals, challenges, and budget. We listen, understand, and propose the right digital roadmap for your business.</p>
+          </div>
+        </div>
+        <div class="process-step reveal" data-delay="100">
+          <div class="ps-dot">
+            <span class="ps-num">2</span>
+          </div>
+          <div class="ps-card">
+            <div class="ps-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+            </div>
+            <h4>Custom Strategy</h4>
+            <p>We craft a tailored digital strategy with clear KPIs, timelines, and milestones — built specifically for your industry and audience.</p>
+          </div>
+        </div>
+        <div class="process-step reveal" data-delay="200">
+          <div class="ps-dot">
+            <span class="ps-num">3</span>
+          </div>
+          <div class="ps-card">
+            <div class="ps-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 8h2M11 8h6M7 11h4"/></svg>
+            </div>
+            <h4>Design &amp; Build</h4>
+            <p>Our expert team starts executing — designing creatives, building websites, setting up campaigns, and integrating AI automation tools.</p>
+          </div>
+        </div>
+        <div class="process-step reveal" data-delay="300">
+          <div class="ps-dot">
+            <span class="ps-num">4</span>
+          </div>
+          <div class="ps-card">
+            <div class="ps-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+            </div>
+            <h4>Launch &amp; Optimize</h4>
+            <p>We go live and immediately start A/B testing, monitoring performance metrics, and fine-tuning campaigns for maximum results.</p>
+          </div>
+        </div>
+        <div class="process-step reveal" data-delay="400">
+          <div class="ps-dot">
+            <span class="ps-num">5</span>
+          </div>
+          <div class="ps-card">
+            <div class="ps-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            </div>
+            <h4>Scale &amp; Grow</h4>
+            <p>With results proven, we scale what works — expanding your reach, increasing budgets on winning campaigns, and reporting growth monthly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PORTFOLIO ==================== -->
+  <section class="section section-alt" id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Work</span>
+        <h2 class="section-title">Projects That <span class="text-cyan">Drive Real Growth</span></h2>
+        <p class="section-sub">A curated showcase of digital transformations we've delivered for clients across India.</p>
+      </div>
+      <div class="portfolio-filters reveal">
+        <button class="pf-btn active" data-filter="all">All Work</button>
+        <button class="pf-btn" data-filter="web">Web Dev</button>
+        <button class="pf-btn" data-filter="marketing">Marketing</button>
+        <button class="pf-btn" data-filter="design">Design</button>
+        <button class="pf-btn" data-filter="ai">AI Solutions</button>
+      </div>
+      <div class="portfolio-grid">
+        <div class="pf-card reveal" data-category="web" data-delay="0">
+          <div class="pf-thumb" style="--h:190; --s:70%;">
+            <div class="pf-overlay">
+              <span class="pf-tag">Web Development</span>
+              <h4>Export Business Portal</h4>
+              <p>Custom B2B portal for Indore-based textile exporter — 3x inquiry increase in 60 days.</p>
+              <a href="#contact" class="pf-cta">View Details →</a>
+            </div>
+          </div>
+        </div>
+        <div class="pf-card pf-large reveal" data-category="marketing" data-delay="100">
+          <div class="pf-thumb" style="--h:220; --s:60%;">
+            <div class="pf-overlay">
+              <span class="pf-tag">Digital Marketing</span>
+              <h4>Manufacturing Lead Campaign</h4>
+              <p>Google + Meta campaign for auto parts manufacturer — ₹8L revenue in first month.</p>
+              <a href="#contact" class="pf-cta">View Details →</a>
+            </div>
+          </div>
+        </div>
+        <div class="pf-card reveal" data-category="design" data-delay="200">
+          <div class="pf-thumb" style="--h:40; --s:80%;">
+            <div class="pf-overlay">
+              <span class="pf-tag">Brand Design</span>
+              <h4>IT Startup Identity</h4>
+              <p>Complete brand identity for Indore fintech startup — logo, guidelines, pitch deck.</p>
+              <a href="#contact" class="pf-cta">View Details →</a>
+            </div>
+          </div>
+        </div>
+        <div class="pf-card reveal" data-category="ai" data-delay="0">
+          <div class="pf-thumb" style="--h:260; --s:65%;">
+            <div class="pf-overlay">
+              <span class="pf-tag">AI Solutions</span>
+              <h4>AI Lead Bot Deployment</h4>
+              <p>WhatsApp + LinkedIn AI outreach bot — 340% increase in qualified leads for real estate firm.</p>
+              <a href="#contact" class="pf-cta">View Details →</a>
+            </div>
+          </div>
+        </div>
+        <div class="pf-card reveal" data-category="web" data-delay="100">
+          <div class="pf-thumb" style="--h:300; --s:55%;">
+            <div class="pf-overlay">
+              <span class="pf-tag">E-Commerce</span>
+              <h4>Retail Store Website</h4>
+              <p>Full e-commerce platform for local retailer — ₹12L+ online revenue in first quarter.</p>
+              <a href="#contact" class="pf-cta">View Details →</a>
+            </div>
+          </div>
+        </div>
+        <div class="pf-card reveal" data-category="marketing" data-delay="200">
+          <div class="pf-thumb" style="--h:160; --s:75%;">
+            <div class="pf-overlay">
+              <span class="pf-tag">SEO Campaign</span>
+              <h4>Healthcare Clinic SEO</h4>
+              <p>Local SEO for multi-specialty clinic — Page 1 for 47 keywords, 218% traffic growth.</p>
+              <a href="#contact" class="pf-cta">View Details →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY US ==================== -->
+  <section class="section" id="why">
+    <div class="container">
+      <div class="why-wrapper">
+        <div class="why-left reveal">
+          <span class="section-tag">Why Choose Us</span>
+          <h2 class="section-title">Not Just an Agency.<br/><span class="text-gold">Your Growth Partner.</span></h2>
+          <p class="why-desc">We've served exporters, manufacturers, IT firms, and startups. We understand the unique challenges of Indian businesses and build solutions specifically for your market.</p>
+          <div class="why-highlight">
+            <div class="wh-num">₹2Cr+</div>
+            <div>
+              <strong>Revenue Generated</strong>
+              <span>For our clients in the last 12 months alone</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn-primary mt-btn">Start Growing Today
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="why-right">
+          <div class="why-grid">
+            <div class="wg-card reveal" data-delay="0">
+              <div class="wgc-icon cyan-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <h4>Fast Turnaround</h4>
+              <p>Most projects delivered 30% faster than industry standard. We don't believe in keeping you waiting.</p>
+            </div>
+            <div class="wg-card reveal" data-delay="100">
+              <div class="wgc-icon gold-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              </div>
+              <h4>Full-Stack Capability</h4>
+              <p>Design, develop, market, and automate — everything under one roof. No need to juggle multiple vendors.</p>
+            </div>
+            <div class="wg-card reveal" data-delay="200">
+              <div class="wgc-icon cyan-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+              </div>
+              <h4>Transparent Reporting</h4>
+              <p>Weekly reports with real numbers. No smoke, no mirrors — just clear data showing exactly what we've achieved.</p>
+            </div>
+            <div class="wg-card reveal" data-delay="300">
+              <div class="wgc-icon gold-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h4>MSME Certified</h4>
+              <p>Government-certified agency. Trusted, regulated, and eligible for MSME schemes and subsidies on your projects.</p>
+            </div>
+            <div class="wg-card reveal" data-delay="400">
+              <div class="wgc-icon cyan-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              </div>
+              <h4>Client-First Culture</h4>
+              <p>Your business goals are our business goals. We're invested in your long-term success, not just invoices.</p>
+            </div>
+            <div class="wg-card reveal" data-delay="500">
+              <div class="wgc-icon gold-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93A10 10 0 1120.66 8M22 2l-3 3-3-3"/></svg>
+              </div>
+              <h4>Continuous Improvement</h4>
+              <p>AI + analytics allow us to constantly optimize campaigns, reducing cost per lead while improving conversion rates.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="section section-alt" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Client Stories</span>
+        <h2 class="section-title">Real Results from <span class="text-cyan">Real Businesses</span></h2>
+      </div>
+      <div class="testimonials-slider">
+        <div class="testi-track" id="testiTrack">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"Patidar Digital Hub transformed our textile export business completely. Their AI lead generation brought us 60+ qualified B2B inquiries in the first month alone. The ROI has been phenomenal — easily 8x our investment."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="--av-hue:200">RV</div>
+              <div class="testi-info">
+                <strong>Rajesh Verma</strong>
+                <span>MD, Verma Textile Exports, Indore</span>
+              </div>
+              <div class="testi-result">+8x ROI</div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"We tried 3 agencies before PDH. None came close. They built our entire e-commerce website, ran our ads, and handled our social media. Our monthly revenue went from ₹2L to ₹9L in 4 months. Incredible team."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="--av-hue:30">PM</div>
+              <div class="testi-info">
+                <strong>Priya Malhotra</strong>
+                <span>Founder, Malhotra Jewels Online</span>
+              </div>
+              <div class="testi-result">4.5x Revenue</div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"The data entry team at PDH processed over 50,000 product records for our ERP migration in just 2 weeks. Zero errors. Zero delays. If you need data work done right, look no further than this team."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="--av-hue:280">AS</div>
+              <div class="testi-info">
+                <strong>Arun Sharma</strong>
+                <span>IT Manager, Sharma Auto Components</span>
+              </div>
+              <div class="testi-result">0 Errors</div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"PDH built our SEO strategy from scratch. Within 6 months, we ranked #1 on Google for our key service in Indore. Patient traffic tripled and our appointment bookings went up 220%. World-class work."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="--av-hue:160">DK</div>
+              <div class="testi-info">
+                <strong>Dr. Deepika Kulkarni</strong>
+                <span>Kulkarni Multi-Specialty Clinic, Indore</span>
+              </div>
+              <div class="testi-result">+220% Bookings</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-controls">
+          <button class="testi-btn" id="testiPrev" aria-label="Previous">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button class="testi-btn" id="testiNext" aria-label="Next">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PRICING ==================== -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Pricing Plans</span>
+        <h2 class="section-title">Invest in Growth.<br/><span class="text-gold">Get Real Returns.</span></h2>
+        <p class="section-sub">Transparent pricing. No hidden fees. Cancel anytime.</p>
+      </div>
+      <div class="pricing-toggle-wrap reveal">
+        <span id="toggleMonthly" class="ptl active">Monthly</span>
+        <div class="ptoggle" id="pToggle">
+          <div class="ptoggle-knob"></div>
+        </div>
+        <span id="toggleYearly" class="ptl">Yearly <span class="save-badge">Save 20%</span></span>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card reveal" data-delay="0">
+          <div class="pc-tier">Starter</div>
+          <div class="pc-price">
+            <span class="pc-currency">₹</span>
+            <span class="pc-amount monthly-price">4,999</span>
+            <span class="pc-amount yearly-price" style="display:none">3,999</span>
+            <span class="pc-period">/month</span>
+          </div>
+          <p class="pc-tagline">Perfect for small businesses getting started online.</p>
+          <ul class="pc-features">
+            <li class="feat-yes">1 service of your choice</li>
+            <li class="feat-yes">Basic website or 5 social posts/month</li>
+            <li class="feat-yes">2 revisions per deliverable</li>
+            <li class="feat-yes">Email support</li>
+            <li class="feat-yes">Monthly report</li>
+            <li class="feat-no">AI-powered campaigns</li>
+            <li class="feat-no">Dedicated account manager</li>
+          </ul>
+          <a href="#contact" class="btn-outline-card">Get Started</a>
+        </div>
+
+        <div class="price-card price-popular reveal" data-delay="100">
+          <div class="pc-popular-badge">Most Popular</div>
+          <div class="pc-tier">Growth</div>
+          <div class="pc-price">
+            <span class="pc-currency">₹</span>
+            <span class="pc-amount monthly-price">12,999</span>
+            <span class="pc-amount yearly-price" style="display:none">10,399</span>
+            <span class="pc-period">/month</span>
+          </div>
+          <p class="pc-tagline">For businesses ready to scale their digital presence.</p>
+          <ul class="pc-features">
+            <li class="feat-yes">3 services bundled</li>
+            <li class="feat-yes">Website + Digital Marketing</li>
+            <li class="feat-yes">Unlimited revisions</li>
+            <li class="feat-yes">Priority WhatsApp support</li>
+            <li class="feat-yes">Weekly performance report</li>
+            <li class="feat-yes">AI-powered lead generation</li>
+            <li class="feat-no">Dedicated account manager</li>
+          </ul>
+          <a href="#contact" class="btn-primary-card">Get Started</a>
+        </div>
+
+        <div class="price-card reveal" data-delay="200">
+          <div class="pc-tier">Enterprise</div>
+          <div class="pc-price">
+            <span class="pc-currency">₹</span>
+            <span class="pc-amount monthly-price">29,999</span>
+            <span class="pc-amount yearly-price" style="display:none">23,999</span>
+            <span class="pc-period">/month</span>
+          </div>
+          <p class="pc-tagline">Full-service digital transformation for ambitious companies.</p>
+          <ul class="pc-features">
+            <li class="feat-yes">All 6 services included</li>
+            <li class="feat-yes">Custom AI solutions &amp; automation</li>
+            <li class="feat-yes">Unlimited revisions &amp; projects</li>
+            <li class="feat-yes">24/7 dedicated support</li>
+            <li class="feat-yes">Real-time analytics dashboard</li>
+            <li class="feat-yes">AI-powered full-funnel campaigns</li>
+            <li class="feat-yes">Dedicated account manager</li>
+          </ul>
+          <a href="#contact" class="btn-outline-card">Get Started</a>
+        </div>
+      </div>
+      <p class="pricing-note reveal">Custom plans available for exporters, manufacturers &amp; agencies. <a href="#contact">Contact us →</a></p>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ ==================== -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="faq-wrapper">
+        <div class="faq-left reveal">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title">Common Questions<br/><span class="text-cyan">Answered Honestly</span></h2>
+          <p class="faq-desc">Can't find what you're looking for? Chat with us directly on WhatsApp.</p>
+          <a href="https://wa.me/919XXXXXXXXX" class="whatsapp-cta" target="_blank">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+        <div class="faq-right reveal">
+          <div class="faq-list" id="faqList">
+            <div class="faq-item">
+              <button class="faq-q">
+                How quickly can you start on my project?
+                <span class="faq-arrow">+</span>
+              </button>
+              <div class="faq-a">
+                <p>We can typically begin within 24–48 hours of receiving your brief and payment. For enterprise projects, we schedule a kick-off meeting within 1 business day.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">
+                Do you work with businesses outside Indore?
+                <span class="faq-arrow">+</span>
+              </button>
+              <div class="faq-a">
+                <p>Absolutely. While we're headquartered in Indore, we serve clients across India — from Mumbai and Delhi to Bangalore and Ahmedabad. All our services are delivered digitally and remotely.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">
+                What industries do you specialize in?
+                <span class="faq-arrow">+</span>
+              </button>
+              <div class="faq-a">
+                <p>We have deep expertise working with exporters, manufacturers, IT/tech companies, healthcare providers, retail businesses, startups, and educational institutions. We understand the unique challenges of Indian SMEs.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">
+                How does your AI lead generation work?
+                <span class="faq-arrow">+</span>
+              </button>
+              <div class="faq-a">
+                <p>We use AI tools to identify your ideal customer profile, scrape verified contact data, automate multi-channel outreach (email, LinkedIn, WhatsApp), and track engagement — delivering only qualified, interested leads to your sales team.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">
+                Can I get a custom package beyond the listed plans?
+                <span class="faq-arrow">+</span>
+              </button>
+              <div class="faq-a">
+                <p>Yes, absolutely. All our plans are starting points. We build custom packages for clients with specific needs, larger volumes, or multi-location businesses. Contact us for a custom proposal.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q">
+                What's your refund and guarantee policy?
+                <span class="faq-arrow">+</span>
+              </button>
+              <div class="faq-a">
+                <p>We offer unlimited revisions until you're satisfied on all creative and development work. For marketing campaigns, we provide a clear KPI agreement upfront. We stand behind our results with full transparency.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA BANNER ==================== -->
+  <section class="cta-banner reveal">
+    <div class="cta-particles"></div>
+    <div class="container cta-inner">
+      <div class="cta-left">
+        <div class="cta-eyebrow">Ready to Scale?</div>
+        <h2 class="cta-headline">Let's Build Something<br/><span class="text-cyan">Remarkable Together</span></h2>
+        <p class="cta-desc">Join 200+ Indian businesses who've chosen Patidar Digital Hub as their digital growth partner. First consultation is always free.</p>
+      </div>
+      <div class="cta-right">
+        <div class="cta-card">
+          <div class="cta-card-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00C9FF" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Free initial consultation
+          </div>
+          <div class="cta-card-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00C9FF" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Custom proposal in 24 hours
+          </div>
+          <div class="cta-card-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00C9FF" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            No long-term contract required
+          </div>
+          <div class="cta-card-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00C9FF" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Results-backed guarantee
+          </div>
+          <div class="cta-btns">
+            <a href="#contact" class="btn-primary">Book Free Consultation
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="https://wa.me/919XXXXXXXXX" class="btn-whatsapp" target="_blank">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Discuss<br/><span class="text-cyan">Your Project</span></h2>
+          <p class="contact-desc">Fill out the form and we'll get back to you within 4 working hours. Prefer instant response? Chat on WhatsApp.</p>
+
+          <div class="contact-details">
+            <a href="tel:+91XXXXXXXXXX" class="cd-item">
+              <div class="cd-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 012.18 1.18 2 2 0 014 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 8a16 16 0 006.91 6.91"/></svg>
+              </div>
+              <div>
+                <span>Call Us</span>
+                <strong>+91 98765-XXXXX</strong>
+              </div>
+            </a>
+            <a href="mailto:hello@patidardigitalhub.in" class="cd-item">
+              <div class="cd-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span>Email Us</span>
+                <strong>hello@patidardigitalhub.in</strong>
+              </div>
+            </a>
+            <div class="cd-item">
+              <div class="cd-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span>Visit Us</span>
+                <strong>Indore, Madhya Pradesh, India</strong>
+              </div>
+            </div>
+            <a href="https://wa.me/919XXXXXXXXX" class="cd-item whatsapp-item" target="_blank">
+              <div class="cd-icon cd-icon-wa">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </div>
+              <div>
+                <span>WhatsApp</span>
+                <strong>Chat Instantly</strong>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm">
+            <div class="cf-header">
+              <h3>Send Us a Message</h3>
+              <p>We reply within 4 working hours</p>
+            </div>
+            <div class="form-row-2">
+              <div class="form-field">
+                <label>Your Name *</label>
+                <input type="text" name="name" placeholder="Rahul Sharma" required/>
+              </div>
+              <div class="form-field">
+                <label>Email Address *</label>
+                <input type="email" name="email" placeholder="rahul@business.com" required/>
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-field">
+                <label>WhatsApp Number</label>
+                <input type="tel" name="whatsapp" placeholder="+91 98765 43210"/>
+              </div>
+              <div class="form-field">
+                <label>Company / Business</label>
+                <input type="text" name="company" placeholder="Your Company Name"/>
+              </div>
+            </div>
+            <div class="form-field">
+              <label>Service Required *</label>
+              <select name="service" required>
+                <option value="">Select the service you need...</option>
+                <option value="data-entry">Data Entry &amp; Processing</option>
+                <option value="web-dev">Web Development</option>
+                <option value="graphic-design">Graphic Design</option>
+                <option value="digital-marketing">Digital Marketing</option>
+                <option value="ai-solutions">AI Solutions</option>
+                <option value="lead-gen">Lead Generation</option>
+                <option value="full-package">Full Digital Package</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label>Monthly Budget</label>
+              <select name="budget">
+                <option value="">Select your budget range...</option>
+                <option value="under5k">Under ₹5,000</option>
+                <option value="5k-15k">₹5,000 – ₹15,000</option>
+                <option value="15k-30k">₹15,000 – ₹30,000</option>
+                <option value="above30k">Above ₹30,000</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label>Project Details *</label>
+              <textarea name="message" rows="4" placeholder="Tell us about your business, goals, current challenges, and what success looks like for you..." required></textarea>
+            </div>
+            <button type="submit" class="btn-form-submit" id="formSubmit">
+              <span class="btn-text">Send Message</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <div class="form-success-msg" id="formSuccess">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00C9FF" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Message received! We'll reply within 4 hours. Check your WhatsApp too.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-top-inner">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <div class="logo-mark">
+              <svg width="30" height="30" viewBox="0 0 32 32" fill="none">
+                <rect width="32" height="32" rx="8" fill="url(#fLogoGrad)"/>
+                <path d="M8 8h6v16H8V8zm10 0h6v7h-6V8zm0 9h6v7h-6v-7z" fill="white" opacity="0.9"/>
+                <defs>
+                  <linearGradient id="fLogoGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#00C9FF"/>
+                    <stop offset="1" stop-color="#0066CC"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="logo-text">
+              <span class="logo-name">Patidar Digital Hub</span>
+              <span class="logo-sub">Indore's #1 Agency</span>
+            </div>
+          </a>
+          <p class="footer-about">Transforming Indian businesses with AI-powered digital solutions. MSME Certified. Trusted by 200+ clients across India.</p>
+          <div class="footer-cert">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FFB800" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            MSME Certified — Govt. of India
+          </div>
+          <div class="footer-socials">
+            <a href="#" class="fsoc" aria-label="Instagram">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="fsoc" aria-label="LinkedIn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="fsoc" aria-label="Facebook">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" class="fsoc" aria-label="YouTube">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h5>Services</h5>
+            <ul>
+              <li><a href="#services">Data Entry</a></li>
+              <li><a href="#services">Web Development</a></li>
+              <li><a href="#services">Graphic Design</a></li>
+              <li><a href="#services">Digital Marketing</a></li>
+              <li><a href="#services">AI Solutions</a></li>
+              <li><a href="#services">Lead Generation</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Company</h5>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#testimonials">Testimonials</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Industries</h5>
+            <ul>
+              <li><a href="#contact">Exporters &amp; Importers</a></li>
+              <li><a href="#contact">Manufacturers</a></li>
+              <li><a href="#contact">IT &amp; Startups</a></li>
+              <li><a href="#contact">Healthcare</a></li>
+              <li><a href="#contact">Retail &amp; E-commerce</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Contact</h5>
+            <ul>
+              <li><a href="tel:+91XXXXXXXXXX">+91 98765-XXXXX</a></li>
+              <li><a href="mailto:hello@patidardigitalhub.in">hello@patidardigitalhub.in</a></li>
+              <li><a href="#contact">Book a Free Call</a></li>
+              <li><a href="https://wa.me/919XXXXXXXXX">WhatsApp Us</a></li>
+              <li>Indore, MP, India</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2025 Patidar Digital Hub. All Rights Reserved. | MSME Registered | Made with ❤️ in Indore</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/919XXXXXXXXX" class="wa-float" target="_blank" id="waFloat" aria-label="Chat on WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-tooltip">Chat with us!</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
